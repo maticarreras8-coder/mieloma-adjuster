@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Outputs
+outputs/
+*.pdf
+
+# Local assets if you prefer not to publish logo
+# assets/hb_logo.jpg
+
+# Editor
+.vscode/
+.idea/
